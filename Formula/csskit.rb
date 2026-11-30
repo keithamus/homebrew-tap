@@ -5,23 +5,23 @@ class Csskit < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/csskit/csskit/releases/download/v0.0.42/csskit-darwin-arm64"
-      sha256 "89b9e41d80fb876b49346de47b3c4879b52fc589adf64ff58cd853aa964ce2e4"
+      url "https://github.com/csskit/csskit/releases/download/v0.0.43/csskit-darwin-arm64"
+      sha256 "f8f5372cc9d1460c76642ea1f3e51fabf1729b1ea1b0ef01ec60a903bfc1ab34"
     end
     on_intel do
-      url "https://github.com/csskit/csskit/releases/download/v0.0.42/csskit-darwin-x64"
-      sha256 "2abf797d3618d865c312bbdae1403663cda0d7bc8f0ce2fd3476711774d0e125"
+      url "https://github.com/csskit/csskit/releases/download/v0.0.43/csskit-darwin-x64"
+      sha256 "afbf7edbd93f966e29b8ba8257bfa5dd28db953ed74a5c76100a9c8829733d10"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/csskit/csskit/releases/download/v0.0.42/csskit-linux-arm64"
-      sha256 "0fae1969e9f7ac40c44ec5713f34a4a340f273d1ec378c4f42465e101f171e0f"
+      url "https://github.com/csskit/csskit/releases/download/v0.0.43/csskit-linux-arm64"
+      sha256 "7dc6d42d265988fbf6a0cb99f3c95901cc51ba363d1a6ce89c15a3ef337b2fcb"
     end
     on_intel do
-      url "https://github.com/csskit/csskit/releases/download/v0.0.42/csskit-linux-x64"
-      sha256 "6b4c94a69f980a59e893d56e3aa692ecdb30adc06b70d374e2a505ed3aef6207"
+      url "https://github.com/csskit/csskit/releases/download/v0.0.43/csskit-linux-x64"
+      sha256 "2897dd361a0b47e7dd7451c9d67678f42348daee3f1c40ab3f79a7b8c5d46ab6"
     end
   end
 
